@@ -1,0 +1,14 @@
+:root {
+  --primary-color: rgb(189, 245, 189);
+  --secondary-color: rgb(157, 168, 238);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

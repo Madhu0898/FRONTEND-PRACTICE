@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data_types</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h3>I will smile throughtout this course</h3>
+
+    <script>
+      /*  let name = "suresh";
+      let age = 20;
+      age = age + (2 + 4);
+      ++age;
+      console.log(`${name}'s' age is ${age}`); */
+      // ----------------------------------------------------------
+
+      let title = "JS by Suresh Tech";
+      let price = 300;
+      let noOfPages = 200;
+      let author = "Suresh";
+
+      // typeof Statements
+
+      /* console.log(typeof "Suresh");
+
+      console.log(typeof 300);
+
+      console.log(typeof title);
+
+      console.log(typeof typeof noOfPages);
+
+      console.log(price);
+      console.log(author); */
+
+      class Book {
+        static author = "Suresh";
+        constructor(title, price, nPages, author) {
+          this.title = title;
+          this.price = price;
+          this.numberOfPages = nPages;
+        }
+        updatePrice(newPrice) {
+          this.price = newPrice;
+        }
+
+        updatepages(newnumberOfPages) {
+          this.noOfPages = newnumberOfPages;
+        }
+        static getbookname() {
+          return Book.author;
+        }
+      }
+      let JS = new Book(`JavaScript by Suresh Tech's`, 300, 200);
+      let PY = new Book(`Python by Suresh Tech's`, 250, 150);
+      let HTML = new Book(`Html by Suresh tech's`, 150, 100);
+      console.log(JS.title, price, author);
+
+      JS.updatePrice(250);
+      console.log(JS.price);
+
+      JS.updatepages(198);
+      console.log(JS.noOfPages);
+
+      // console.log(PY.price, author);
+      // console.log(HTML.numberOfPages, author);
+
+      console.log(Book.author);
+      console.log(Book.getbookname);
+    </script>
+  </body>
+</html>

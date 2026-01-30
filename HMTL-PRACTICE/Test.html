@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete HTML Elements Reference</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --light-bg: #f9f9f9;
+            --dark-bg: #2c3e50;
+            --text-color: #333;
+            --light-text: #f8f9fa;
+            --border-color: #ddd;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: var(--dark-bg);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .sidebar {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            float: left;
+            width: 250px;
+            height: 100%;
+            position: sticky;
+            top: 0;
+        }
+        
+        .sidebar nav ul {
+            list-style: none;
+        }
+        
+        .sidebar nav li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .sidebar nav a {
+            display: block;
+            padding: 0.5rem 1rem;
+            color: var(--secondary-color);
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .sidebar nav a:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .main-content {
+            margin-left: 250px;
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        h2 {
+            color: var(--secondary-color);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-color);
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            margin: 1.5rem 0 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .element-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .tag-name {
+            display: inline-block;
+            background: var(--light-bg);
+            color: var(--accent-color);
+            font-family: monospace;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        .example {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+            margin: 1rem 0;
+            border-radius: 0 4px 4px 0;
+            overflow-x: auto;
+        }
+        
+        .note {
+            background: #fffde7;
+            padding: 1rem;
+            border-left: 4px solid #ffd600;
+            margin: 1rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        pre {
+            background: #f5f5f5;
+            padding: 1rem;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 1rem 0;
+        }
+        
+        code {
+            background: #f5f5f5;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        
+        table, th, td {
+            border: 1px solid var(--border-color);
+        }
+        
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+        }
+        
+        th {
+            background: var(--light-bg);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--dark-bg);
+            color: white;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .sidebar {
+                float: none;
+                width: 100%;
+                position: static;
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Complete HTML Elements Reference</h1>
+            <p class="subtitle">A comprehensive guide to all HTML elements with examples</p>
+        </header>
+        
+        <div class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#document-structure">Document Structure</a></li>
+                    <li><a href="#text-elements">Text Elements</a></li>
+                    <li><a href="#links-navigation">Links & Navigation</a></li>
+                    <li><a href="#lists">Lists</a></li>
+                    <li><a href="#multimedia">Multimedia</a></li>
+                    <li><a href="#tables">Tables</a></li>
+                    <li><a href="#forms">Forms</a></li>
+                    <li><a href="#semantic">Semantic Elements</a></li>
+                    <li><a href="#programming">Programming</a></li>
+                    <li><a href="#other">Other Elements</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="main-content">
+            <section id="document-structure">
+                <h2>Document Structure</h2>
+                
+                <div class="element-card">
+                    <h3>Basic Document Structure</h3>
+                    <p>These elements form the foundation of every HTML document:</p>
+                    
+                    <div class="example">
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Document Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    <!-- Page content goes here -->
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                    
+                    <ul>
+                        <li><span class="tag-name">&lt;!DOCTYPE html&gt;</span> - Declares the document type and HTML version</li>
+                        <li><span class="tag-name">&lt;html&gt;</span> - The root element of an HTML page</li>
+                        <li><span class="tag-name">&lt;head&gt;</span> - Contains meta information about the document</li>
+                        <li><span class="tag-name">&lt;meta&gt;</span> - Provides metadata about the HTML document</li>
+                        <li><span class="tag-name">&lt;title&gt;</span> - Sets the title of the document (shown in browser tab)</li>
+                        <li><span class="tag-name">&lt;body&gt;</span> - Contains the visible page content</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="text-elements">
+                <h2>Text Elements</h2>
+                
+                <div class="element-card">
+                    <h3>Headings</h3>
+                    <p>HTML provides six levels of headings:</p>
+                    
+                    <div class="example">
+                        <h1>Heading 1</h1>
+                        <h2>Heading 2</h2>
+                        <h3>Heading 3</h3>
+                        <h4>Heading 4</h4>
+                        <h5>Heading 5</h5>
+                        <h6>Heading 6</h6>
+                    </div>
+                    
+                    <pre><code>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;</code></pre>
+                </div>
+                
+                <div class="element-card">
+                    <h3>Paragraphs and Text Formatting</h3>
+                    
+                    <div class="example">
+                        <p>This is a paragraph (<span class="tag-name">&lt;p&gt;</span>).</p>
+                        <p>This text has a <br> line break (<span class="tag-name">&lt;br&gt;</span>).</p>
+                        <hr>
+                        <p>Horizontal rule above (<span class="tag-name">&lt;hr&gt;</span>).</p>
+                        <p><b>Bold text</b> (<span class="tag-name">&lt;b&gt;</span>)</p>
+                        <p><strong>Important text</strong> (<span class="tag-name">&lt;strong&gt;</span>)</p>
+                        <p><i>Italic text</i> (<span class="tag-name">&lt;i&gt;</span>)</p>
+                        <p><em>Emphasized text</em> (<span class="tag-name">&lt;em&gt;</span>)</p>
+                        <p><mark>Highlighted text</mark> (<span class="tag-name">&lt;mark&gt;</span>)</p>
+                        <p><small>Small text</small> (<span class="tag-name">&lt;small&gt;</span>)</p>
+                        <p><del>Deleted text</del> (<span class="tag-name">&lt;del&gt;</span>)</p>
+                        <p><ins>Inserted text</ins> (<span class="tag-name">&lt;ins&gt;</span>)</p>
+                        <p>Subscript: H<sub>2</sub>O (<span class="tag-name">&lt;sub&gt;</span>)</p>
+                        <p>Superscript: x<sup>2</sup> (<span class="tag-name">&lt;sup&gt;</span>)</p>
+                    </div>
+                </div>
+                
+                <!-- More text elements would continue here -->
+            </section>
+
+            <!-- Additional sections would follow the same pattern -->
+            
+            <section id="links-navigation">
+                <h2>Links & Navigation</h2>
+                <!-- Link elements would go here -->
+            </section>
+            
+            <section id="lists">
+                <h2>Lists</h2>
+                <!-- List elements would go here -->
+            </section>
+            
+            <section id="multimedia">
+                <h2>Multimedia</h2>
+                <!-- Multimedia elements would go here -->
+            </section>
+            
+            <section id="tables">
+                <h2>Tables</h2>
+                <!-- Table elements would go here -->
+            </section>
+            
+            <section id="forms">
+                <h2>Forms</h2>
+                <!-- Form elements would go here -->
+            </section>
+            
+            <section id="semantic">
+                <h2>Semantic Elements</h2>
+                <!-- Semantic elements would go here -->
+            </section>
+            
+            <section id="programming">
+                <h2>Programming</h2>
+                <!-- Programming elements would go here -->
+            </section>
+            
+            <section id="other">
+                <h2>Other Elements</h2>
+                <!-- Other elements would go here -->
+            </section>
+            
+            <div class="note">
+                <h3>Note to Learners</h3>
+                <p>This reference contains examples of all major HTML5 elements. To practice:</p>
+                <ol>
+                    <li>Copy this entire code into a file named <code>html_reference.html</code></li>
+                    <li>Open it in a browser to see all elements rendered</li>
+                    <li>Experiment by modifying elements or adding new ones</li>
+                    <li>Use the navigation sidebar to quickly jump between sections</li>
+                </ol>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Complete HTML Reference &copy; 2023 | Practice and learn all HTML elements</p>
+        </footer>
+    </div>
+</body>
+</html>

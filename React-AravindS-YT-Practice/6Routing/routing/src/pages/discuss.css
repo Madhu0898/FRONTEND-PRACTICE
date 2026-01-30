@@ -1,0 +1,14 @@
+.sub-navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #f5f5f5;
+  padding: 10px;
+  a {
+    padding: 50px;
+    background-color: #fff;
+  }
+  .active-sub-link {
+    color: #fff;
+    background-color: #849ba6;
+  }
+}

@@ -1,0 +1,43 @@
+.lottery-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.box {
+  width: 200px;
+  height: 45px;
+  background-color: rgba(77, 161, 218, 0.301);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin: 5px;
+}
+.lottery-sheet-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.winningBox {
+  background-color: rgb(77, 124, 5);
+  color: white;
+}
+
+.highlightedBox {
+  border: 5px solid rgb(139, 222, 13);
+}
+
+#btn1 {
+  background-color: rgb(104, 111, 215);
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+}
+#btn1:hover {
+  background-color: rgb(19, 33, 232);
+}

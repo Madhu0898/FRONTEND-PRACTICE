@@ -1,0 +1,10 @@
+.member-card {
+  padding: 20px;
+  background-color: rgb(250, 196, 97);
+  color: whitesmoke;
+}
+
+.member-sub-heading {
+  color: rgb(7, 49, 185);
+  font-weight: bold;
+}

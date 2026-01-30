@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events-in-Js</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Events & Event listners</h1>
+
+    <div class="dark-theme" onclick="darkTheme()" ondblclick="lightTheme()">
+      Dark Theme
+    </div>
+
+    <div
+      class="mouse-over"
+      onmouseover="elehover(this)"
+      onmouseout="eleout(this)"
+    >
+      <ul>
+        <li>Revenue</li>
+        <li>sales</li>
+        <li>customers</li>
+        <li>settings</li>
+      </ul>
+    </div>
+
+    <div id="loginBtn">Login</div>
+
+    <div class="login-model" id="loginSection">
+      <h3 class="loginTitle">Login</h3>
+      <div id="closeBtn">close</div>
+      <input type="text" placeholder="Enter your name" />
+      <input type="password" placeholder="Enter your password" /> <br />
+      <button id="loginSubmit">Submit</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

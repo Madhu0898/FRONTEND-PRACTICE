@@ -1,0 +1,13 @@
+.navSection {
+  border: 2px solid red;
+  background: #8f99ec;
+  display: flex;
+  justify-content: space-evenly;
+}
+.navSection ul li {
+  display: inline-flex;
+  font-size: 2rem;
+  margin: 20px;
+  list-style: none;
+  color: white;
+}
